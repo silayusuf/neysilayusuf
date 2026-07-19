@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Media Pembelajaran PPKn Kelas VIII SMP</title>
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',Arial,sans-serif;
+}
+
+
+html{
+scroll-behavior:smooth;
+}
+
+
+body{
+
+background:#f1f3f6;
+overflow-x:hidden;
+overflow-y:auto;
+
+}
+
+
+/* HEADER */
+
+header{
+
+background:linear-gradient(135deg,#b71c1c,#ef5350);
+color:white;
+
+text-align:center;
+
+padding:25px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.25);
+
+}
+
+
+header h1{
+
+font-size:32px;
+
+}
+
+
+header p{
+
+margin-top:10px;
+font-size:18px;
+
+}
+
+
+
+/* NAVIGASI */
+
+nav{
+
+background:#222;
+
+display:flex;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+gap:10px;
+
+padding:15px;
+
+}
+
+
+nav a{
+
+color:white;
+
+text-decoration:none;
+
+padding:10px 18px;
+
+border-radius:25px;
+
+transition:.3s;
+
+font-weight:bold;
+
+}
+
+
+nav a:hover,
+nav a.active{
+
+background:#e53935;
+
+}
+
+
+
+/* PROGRESS */
+
+#progress{
+
+background:white;
+
+padding:10px;
+
+text-align:center;
+
+font-weight:bold;
+
+color:#c62828;
+
+}
+
+
+
+/* SLIDER */
+
+
+.slide{
+    position:relative;
+    display:none;
+    width:100%;
+    padding:35px;
+    background:white;
+}
+
+.slide.active{
+    display:block;
+}
+
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:scale(.96);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+
+
+/* JUDUL */
+
+h2{
+
+color:#c62828;
+
+margin-bottom:20px;
+
+font-size:30px;
+
+}
+
+
+h3{
+
+margin-bottom:10px;
+
+color:#444;
+
+}
+
+
+p{
+
+line-height:1.7;
+
+}
+
+
+
+/* CARD */
+
+
+.card{
+
+background:white;
+
+padding:20px;
+
+margin:20px 0;
+
+border-radius:15px;
+
+box-shadow:
+0 8px 20px rgba(0,0,0,.1);
+
+transition:.3s;
+
+}
+
+
+.card:hover{
+
+transform:translateY(-7px);
+
+}
+
+
+
+/* GAMBAR */
+
+.gallery{
+
+display:flex;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+gap:20px;
+
+}
+
+
+.gallery img{
+
+width:300px;
+
+border-radius:15px;
+
+border:3px solid #ddd;
+
+box-shadow:0 8px 15px rgba(0,0,0,.2);
+
+transition:.4s;
+
+}
+
+
+.gallery img:hover{
+
+transform:scale(1.08);
+
+}
+
+
+
+/* SOAL */
+
+
+.question{
+
+background:#fafafa;
+
+padding:20px;
+
+margin-bottom:20px;
+
+border-radius:15px;
+
+border-left:6px solid #c62828;
+
+box-shadow:
+0 5px 15px rgba(0,0,0,.08);
+
+}
+
+
+
+input[type=text]{
+
+
+width:100%;
+
+padding:12px;
+
+margin-top:10px;
+
+border-radius:8px;
+
+border:1px solid #bbb;
+
+font-size:16px;
+
+
+}
+
+
+
+/* BUTTON */
+
+
+button{
+
+
+background:linear-gradient(
+45deg,#c62828,#ef5350
+);
+
+
+border:none;
+
+color:white;
+
+padding:12px 22px;
+
+border-radius:30px;
+
+cursor:pointer;
+
+font-size:16px;
+
+margin:5px;
+
+box-shadow:
+0 5px 12px rgba(0,0,0,.2);
+
+transition:.3s;
+
+
+}
+
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+
+
+/* HASIL */
+
+
+#hasil,
+#hasilEvaluasi{
+
+margin-top:20px;
+
+padding:20px;
+
+background:#e8f5e9;
+
+border-radius:15px;
+
+font-size:20px;
+
+animation:muncul .7s;
+
+}
+
+
+@keyframes muncul{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+/* VIDEO */
+
+iframe{
+
+max-width:100%;
+
+border-radius:15px;
+
+box-shadow:
+0 8px 20px rgba(0,0,0,.2);
+
+}
+
+
+
+/* KONTROL */
+
+.control{
+
+position:fixed;
+
+bottom:20px;
+
+right:20px;
+
+z-index:99;
+
+}
+
+
+
+/* FOOTER */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:10px;
+    margin-top:20px;
+}
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<header>
+
+<h1>
+MEDIA PEMBELAJARAN PPKn KELAS VIII SMP
+</h1>
+
+<p>
+Kedudukan dan Fungsi Pancasila sebagai Dasar Negara
+</p>
+
+</header>
+
+
+
+<nav>
+
+<a onclick="pindahSlide(0)">Beranda</a>
+
+<a onclick="pindahSlide(1)">Materi</a>
+
+<a onclick="pindahSlide(2)">Video</a>
+
+<a onclick="pindahSlide(3)">Infografis</a>
+
+<a onclick="pindahSlide(4)">Latihan</a>
+
+<a onclick="pindahSlide(5)">Evaluasi</a>
+
+
+</nav>
+
+
+<div id="progress">
+
+Halaman 1 dari 6
+
+</div>
+
+
+
+<div class="slider" id="slider">
+
+
+
+<section class="slide">
+
+
+<h2>Beranda</h2>
+
+
+<div class="card">
+
+
+<h3>Selamat Datang di Media Pembelajaran PPKn</h3>
+
+<p>
+Selamat datang pada media pembelajaran Pendidikan Pancasila dan
+Kewarganegaraan (PPKn) kelas VIII SMP. Media pembelajaran ini
+membahas materi mengenai kedudukan dan fungsi Pancasila sebagai
+dasar negara serta UUD NRI Tahun 1945 sebagai konstitusi negara.
+</p>
+
+<p>
+Melalui website ini, peserta didik dapat mempelajari materi secara
+mandiri melalui berbagai fitur pembelajaran seperti materi BAB 1 dan
+BAB 2, video pembelajaran, infografis, latihan soal, serta evaluasi
+akhir untuk mengukur pemahaman terhadap materi yang telah dipelajari.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Tujuan Pembelajaran</h3>
+
+<ul>
+
+<li>
+Memahami kedudukan dan fungsi Pancasila sebagai dasar negara dan
+pandangan hidup bangsa Indonesia.
+</li>
+
+<li>
+Menjelaskan kedudukan serta fungsi UUD NRI Tahun 1945 sebagai
+konstitusi negara Indonesia.
+</li>
+
+<li>
+Mengidentifikasi nilai-nilai Pancasila dan penerapannya dalam
+kehidupan sehari-hari.
+</li>
+
+<li>
+Meningkatkan pemahaman peserta didik melalui kegiatan latihan dan
+evaluasi pembelajaran.
+</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Petunjuk Pembelajaran</h3>
+
+<p>
+Silakan pelajari materi secara berurutan mulai dari BAB 1 hingga BAB 2.
+Setelah memahami materi, lanjutkan dengan menonton video pembelajaran,
+mempelajari infografis, mengerjakan latihan soal, dan mengikuti evaluasi
+akhir untuk mengetahui tingkat pemahaman.
+</p>
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="slide">
+
+<h2>📚 Materi Pembelajaran</h2>
+
+<div class="card">
+
+<h3>
+Pilih Bab yang Akan Dipelajari
+</h3>
+
+<p>
+Klik tombol di bawah untuk membuka materi pembelajaran PPKn.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>
+📘 BAB 1 - Kedudukan dan Fungsi Pancasila
+</h3>
+
+
+<p>
+
+Materi ini membahas Pancasila sebagai dasar negara,
+pandangan hidup bangsa, sumber dari segala sumber hukum,
+serta penerapan nilai-nilai Pancasila dalam kehidupan sehari-hari.
+
+</p>
+
+
+<a href="bab1.html">
+
+<button>
+Buka BAB 1
+</button>
+
+</a>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+<h3>
+📗 BAB 2 - UUD NRI Tahun 1945 sebagai Konstitusi Negara
+</h3>
+
+
+<p>
+
+Materi ini membahas pengertian konstitusi, kedudukan dan fungsi
+UUD NRI Tahun 1945, sejarah, amandemen, serta hak dan kewajiban
+warga negara.
+
+</p>
+
+
+<a href="bab2.html">
+
+<button>
+Buka BAB 2
+</button>
+
+</a>
+
+
+</div>
+</details>
+
+</section>
+
+
+
+<section class="slide">
+
+<h2>Video Pembelajaran</h2>
+
+<div class="card">
+
+<p>
+Tonton video pembelajaran berikut untuk memperdalam pemahaman
+mengenai materi PPKn tentang Kedudukan dan Fungsi Pancasila sebagai
+Dasar Negara.
+</p>
+
+<br>
+
+<iframe 
+width="700" 
+height="400" 
+src="https://www.youtube.com/embed/0Rg5TLqcbkw?si=fmEpAm5CLZ4DV1cr" 
+title="YouTube video player" 
+frameborder="0" 
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+referrerpolicy="strict-origin-when-cross-origin" 
+allowfullscreen>
+</iframe>
+
+<br><br>
+
+<a href="https://www.youtube.com/watch?v=0Rg5TLqcbkw" target="_blank">
+
+<button>
+▶ Tonton di YouTube
+</button>
+
+</a>
+
+</div>
+
+</section>
+
+<section class="slide">
+
+
+<h2>Infografis</h2>
+
+
+<div class="gallery">
+
+
+<img src="images/images1.jpeg">
+
+<img src="images/images2.jpeg">
+
+<img src="images/infografis.jpg">
+
+<img src="images/infografis.webp">
+
+
+</div>
+
+</section>
+<section class="slide">
+
+<h2>Latihan Soal</h2>
+
+
+<form id="quizForm">
+
+
+<div class="question">
+
+<p><b>1.</b> Pancasila disahkan sebagai dasar negara pada tanggal...</p>
+
+<label><input type="radio" name="q1" value="a"> 1 Juni 1945</label><br>
+<label><input type="radio" name="q1" value="b"> 17 Agustus 1945</label><br>
+<label><input type="radio" name="q1" value="c"> 18 Agustus 1945</label><br>
+<label><input type="radio" name="q1" value="d"> 20 Mei 1908</label>
+
+</div>
+
+
+
+<div class="question">
+
+<p><b>2.</b> Jumlah sila dalam Pancasila adalah...</p>
+
+<label><input type="radio" name="q2" value="a"> 3</label><br>
+<label><input type="radio" name="q2" value="b"> 4</label><br>
+<label><input type="radio" name="q2" value="c"> 5</label><br>
+<label><input type="radio" name="q2" value="d"> 6</label>
+
+</div>
+
+
+
+<div class="question">
+
+<p><b>3.</b> Lambang sila pertama adalah...</p>
+
+<label><input type="radio" name="q3" value="a"> Bintang</label><br>
+<label><input type="radio" name="q3" value="b"> Banteng</label><br>
+<label><input type="radio" name="q3" value="c"> Pohon Beringin</label><br>
+<label><input type="radio" name="q3" value="d"> Padi dan Kapas</label>
+
+</div>
+
+
+<div class="question">
+
+<p><b>4.</b> Bunyi sila ketiga adalah...</p>
+
+<label><input type="radio" name="q4" value="a"> Persatuan Indonesia</label><br>
+<label><input type="radio" name="q4" value="b"> Keadilan Sosial</label><br>
+<label><input type="radio" name="q4" value="c"> Kerakyatan Indonesia</label><br>
+<label><input type="radio" name="q4" value="d"> Ketuhanan Yang Maha Esa</label>
+
+</div>
+
+<div class="question">
+
+<p><b>5.</b> Menghargai perbedaan agama merupakan penerapan sila ke...</p>
+
+<label><input type="radio" name="q5" value="a"> 1</label><br>
+<label><input type="radio" name="q5" value="b"> 2</label><br>
+<label><input type="radio" name="q5" value="c"> 3</label><br>
+<label><input type="radio" name="q5" value="d"> 4</label>
+
+</div>
+
+<button type="button" onclick="cekNilai()">
+
+Periksa Jawaban
+
+</button>
+
+
+<div id="hasil"></div>
+
+
+</form>
+
+
+</section>
+
+<section class="slide">
+
+
+<h2>Evaluasi Akhir</h2>
+
+
+<p>
+Kerjakan seluruh soal dengan teliti.
+</p>
+
+
+
+<form id="evaluasiForm">
+
+
+
+<div class="question">
+
+<p>
+<b>1.</b> Pancasila disahkan sebagai dasar negara pada tanggal...
+</p>
+
+<label><input type="radio" name="e1" value="a">1 Juni 1945</label><br>
+<label><input type="radio" name="e1" value="b">17 Agustus 1945</label><br>
+<label><input type="radio" name="e1" value="c">18 Agustus 1945</label><br>
+<label><input type="radio" name="e1" value="d">20 Mei 1908</label>
+
+</div>
+
+
+
+<div class="question">
+
+<p><b>2.</b> Jumlah sila dalam Pancasila adalah...</p>
+
+<label><input type="radio" name="e2" value="a">3</label><br>
+<label><input type="radio" name="e2" value="b">4</label><br>
+<label><input type="radio" name="e2" value="c">5</label><br>
+<label><input type="radio" name="e2" value="d">6</label>
+
+</div>
+
+
+
+
+<div class="question">
+
+<p><b>3.</b> Lambang sila kedua adalah...</p>
+
+<label><input type="radio" name="e3" value="a">Bintang</label><br>
+<label><input type="radio" name="e3" value="b">Rantai</label><br>
+<label><input type="radio" name="e3" value="c">Beringin</label><br>
+<label><input type="radio" name="e3" value="d">Banteng</label>
+
+</div>
+
+
+
+
+<div class="question">
+
+<p><b>4.</b> Bunyi sila ketiga adalah...</p>
+
+<label><input type="radio" name="e4" value="a">Persatuan Indonesia</label><br>
+<label><input type="radio" name="e4" value="b">Kerakyatan Indonesia</label><br>
+<label><input type="radio" name="e4" value="c">Ketuhanan Yang Maha Esa</label><br>
+<label><input type="radio" name="e4" value="d">Keadilan Sosial</label>
+
+</div>
+
+
+
+
+<div class="question">
+
+<p><b>5.</b> Musyawarah merupakan penerapan sila ke...</p>
+
+<label><input type="radio" name="e5" value="a">2</label><br>
+<label><input type="radio" name="e5" value="b">3</label><br>
+<label><input type="radio" name="e5" value="c">4</label><br>
+<label><input type="radio" name="e5" value="d">5</label>
+
+</div>
+
+
+
+
+<div class="question">
+
+<p><b>6.</b> Pancasila sebagai pandangan hidup berarti...</p>
+
+<label><input type="radio" name="e6" value="a">Pedoman hidup bangsa</label><br>
+<label><input type="radio" name="e6" value="b">Lambang negara</label><br>
+<label><input type="radio" name="e6" value="c">Bendera negara</label><br>
+<label><input type="radio" name="e6" value="d">Lagu kebangsaan</label>
+
+</div>
+
+
+
+
+<div class="question">
+
+<p><b>7.</b> Pancasila terdiri atas enam sila.</p>
+
+<label><input type="radio" name="e7" value="benar">Benar</label><br>
+<label><input type="radio" name="e7" value="salah">Salah</label>
+
+</div>
+
+
+
+
+<div class="question">
+
+<p><b>8.</b> Musyawarah merupakan penerapan sila keempat.</p>
+
+<label><input type="radio" name="e8" value="benar">Benar</label><br>
+<label><input type="radio" name="e8" value="salah">Salah</label>
+
+</div>
+
+
+
+
+<div class="question">
+
+<p><b>9.</b> Pancasila disahkan pada tanggal ....</p>
+
+<input type="text" id="e9">
+
+</div>
+
+
+
+
+<div class="question">
+
+<p><b>10.</b> Lambang sila ketiga adalah ....</p>
+
+<input type="text" id="e10">
+
+</div>
+
+
+
+
+<button type="button" onclick="cekEvaluasi()">
+
+Selesai Evaluasi
+
+</button>
+
+
+<div id="hasilEvaluasi"></div>
+
+
+</form>
+
+
+</section>
+
+
+</div>
+
+
+<div class="control">
+
+
+<button onclick="prevSlide()">
+
+◀ Sebelumnya
+
+</button>
+
+
+<button id="btnNext" onclick="nextSlide()">
+
+Selanjutnya ▶
+
+</button>
+
+</div>
+
+<footer>
+
+© 2026 Media Pembelajaran PPKn Kelas VIII SMP
+
+</footer>
+
+<script>
+
+let slide=0;
+
+const slider=document.getElementById("slider");
+const slides=document.querySelectorAll(".slide");
+
+function updatePage(){
+
+document.getElementById("progress").innerHTML=
+
+"Halaman "+(slide+1)+" dari 6";
+
+let btn=document.getElementById("btnNext");
+
+if(slide==5){
+
+btn.innerHTML="✔ Selesai";
+
+}
+
+else{
+
+btn.innerHTML="Selanjutnya ▶";
+
+}
+
+}
+
+function pindahSlide(n){
+
+    slide=n;
+
+    slides.forEach(s=>{
+        s.classList.remove("active");
+    });
+
+    slides[slide].classList.add("active");
+
+    slider.style.height =
+        slides[slide].offsetHeight+"px";
+
+    updatePage();
+}
+
+window.onresize = updateHeight;
+
+function updateHeight(){
+    const slides = document.querySelectorAll(".slide");
+    slider.style.height = slides[slide].scrollHeight + "px";
+}
+
+window.addEventListener("resize",()=>{
+
+    slider.style.height=
+    slides[slide].offsetHeight+"px";
+
+});
+
+function nextSlide(){
+
+
+if(slide<5){
+
+slide++;
+
+pindahSlide(slide);
+
+}
+
+else{
+
+alert("Pembelajaran selesai. Terima kasih telah mengikuti materi.");
+
+}
+
+}
+
+function prevSlide(){
+
+if(slide>0){
+
+slide--;
+
+pindahSlide(slide);
+
+}
+
+}
+
+function cekNilai(){
+
+let skor=0;
+
+let kunci={
+
+q1:"c",
+q2:"c",
+q3:"a",
+q4:"a",
+q5:"a"
+
+};
+
+for(let soal in kunci){
+
+let jawab=document.querySelector(
+
+`input[name="${soal}"]:checked`
+
+);
+
+
+if(jawab && jawab.value==kunci[soal]){
+
+skor++;
+
+}
+
+}
+
+let nilai=skor*20;
+
+document.getElementById("hasil").innerHTML=
+
+`
+<h3>HASIL LATIHAN</h3>
+
+<p>Benar : ${skor}/5</p>
+
+<p>Nilai : <b>${nilai}</b></p>
+
+`;
+
+}
+
+function cekEvaluasi(){
+
+let skor=0;
+
+let kunci={
+
+e1:"c",
+e2:"c",
+e3:"b",
+e4:"a",
+e5:"c",
+e6:"a",
+e7:"salah",
+e8:"benar"
+
+};
+
+for(let soal in kunci){
+
+let jawab=document.querySelector(
+
+`input[name="${soal}"]:checked`
+
+);
+
+if(jawab && jawab.value==kunci[soal]){
+
+skor++;
+
+}
+
+}
+
+let e9=document.getElementById("e9").value.toLowerCase().trim();
+
+if(e9=="18 agustus 1945"){
+
+skor++;
+
+}
+
+let e10=document.getElementById("e10").value.toLowerCase().trim();
+
+
+if(e10=="pohon beringin" || e10=="beringin"){
+
+skor++;
+
+}
+
+let nilai=skor*10;
+
+let predikat;
+
+if(nilai>=90){
+
+predikat="Sangat Baik";
+
+}
+
+else if(nilai>=75){
+
+predikat="Baik";
+
+}
+
+else if(nilai>=60){
+
+predikat="Cukup";
+
+}
+
+else{
+
+predikat="Perlu Belajar Lagi";
+
+}
+
+document.getElementById("hasilEvaluasi").innerHTML=
+
+`
+
+<h2>HASIL EVALUASI</h2>
+
+<p>Jumlah Benar : <b>${skor}/10</b></p>
+
+<p>Nilai : <b>${nilai}</b></p>
+
+<p>Predikat : <b>${predikat}</b></p>
+
+`;
+
+
+}
+
+document.addEventListener("keydown",function(e){
+
+
+if(e.key=="ArrowRight"){
+
+nextSlide();
+
+}
+
+if(e.key=="ArrowLeft"){
+
+prevSlide();
+
+}
+
+});
+
+let startX=0;
+
+document.addEventListener("touchstart",function(e){
+
+startX=e.touches[0].clientX;
+
+});
+
+document.addEventListener("touchend",function(e){
+
+let endX=e.changedTouches[0].clientX;
+
+if(startX-endX>50){
+
+nextSlide();
+
+}
+
+if(endX-startX>50){
+
+prevSlide();
+
+}
+
+});
+
+slides[0].classList.add("active");
+slider.style.height = slides[0].offsetHeight + "px";
+updatePage();
+
+
+</script>
+
+
+</body>
+</html>
